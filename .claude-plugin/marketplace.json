@@ -1,0 +1,16 @@
+{
+  "name": "nuc-claude-plugins",
+  "description": "Claude Code plugins by nuc: tools that measure something real before advising on it",
+  "owner": {
+    "name": "nuc",
+    "url": "https://github.com/nuc/claude-plugins"
+  },
+  "plugins": [
+    {
+      "name": "room-plan",
+      "source": "./room-plan",
+      "description": "Measure a real room from a 3D scan and lay it out: per-wall clear runs, windows told from doors with their sill heights, the furniture already in the room, then a dimensioned scaled floor plan and a publishable sheet",
+      "version": "0.1.1"
+    }
+  ]
+}

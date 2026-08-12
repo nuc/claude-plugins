@@ -1,0 +1,8 @@
+{
+  "name": "room-plan",
+  "version": "0.1.1",
+  "description": "Measure a real room from a 3D scan and lay it out: per-wall clear runs, windows told from doors with their sill heights, the furniture already in the room, then a dimensioned scaled floor plan and a publishable sheet",
+  "author": {
+    "name": "nuc"
+  }
+}
